@@ -21,7 +21,7 @@ const Footer = () => {
             <div className="flex items-center space-x-2 mb-4">
               <div className="w-8 h-8 gradient-cosmic rounded-lg shadow-glow animate-pulse-glow" />
               <h3 className="text-xl font-bold gradient-cosmic bg-clip-text text-transparent">
-                Nexus3D
+                Future3D
               </h3>
             </div>
             <p className="text-muted-foreground mb-4 max-w-md">
@@ -98,7 +98,7 @@ const Footer = () => {
           className="border-t border-border/20 mt-8 pt-8 text-center"
         >
           <p className="text-muted-foreground">
-            © 2024 Nexus3D. All rights reserved. Crafted with passion and innovation.
+            © 2025 Future3D. All rights reserved. Crafted with passion and innovation.
           </p>
         </motion.div>
       </div>

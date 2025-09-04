@@ -25,7 +25,7 @@ const Header = ({ onLogout }: HeaderProps) => {
           >
             <div className="w-8 h-8 gradient-cosmic rounded-lg shadow-glow animate-pulse-glow" />
             <h1 className="text-2xl font-bold gradient-cosmic bg-clip-text text-transparent">
-              Nexus3D
+              Future3D
             </h1>
           </motion.div>
 
@@ -60,7 +60,7 @@ const Header = ({ onLogout }: HeaderProps) => {
             <div className="hidden md:flex items-center space-x-3">
               <div className="w-8 h-8 gradient-aurora rounded-full animate-pulse-glow" />
               <div>
-                <p className="text-sm font-medium">John Doe</p>
+                <p className="text-sm font-medium">Utkarsh</p>
                 <p className="text-xs text-muted-foreground">Premium User</p>
               </div>
             </div>
