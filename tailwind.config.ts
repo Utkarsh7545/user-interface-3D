@@ -84,11 +84,74 @@ export default {
 					to: {
 						height: '0'
 					}
+				},
+				float: {
+					'0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+					'25%': { transform: 'translateY(-20px) rotate(5deg)' },
+					'50%': { transform: 'translateY(-10px) rotate(0deg)' },
+					'75%': { transform: 'translateY(-15px) rotate(-5deg)' }
+				},
+				'rotate-3d': {
+					'0%': { transform: 'rotateX(0deg) rotateY(0deg) rotateZ(0deg)' },
+					'25%': { transform: 'rotateX(90deg) rotateY(0deg) rotateZ(90deg)' },
+					'50%': { transform: 'rotateX(90deg) rotateY(180deg) rotateZ(180deg)' },
+					'75%': { transform: 'rotateX(180deg) rotateY(180deg) rotateZ(270deg)' },
+					'100%': { transform: 'rotateX(360deg) rotateY(360deg) rotateZ(360deg)' }
+				},
+				morph: {
+					'0%, 100%': { borderRadius: '30% 70% 70% 30% / 30% 30% 70% 70%' },
+					'25%': { borderRadius: '70% 30% 30% 70% / 70% 70% 30% 30%' },
+					'50%': { borderRadius: '50% 50% 50% 50% / 50% 50% 50% 50%' },
+					'75%': { borderRadius: '30% 70% 30% 70% / 70% 30% 70% 30%' }
+				},
+				'pulse-glow': {
+					'0%, 100%': { 
+						boxShadow: '0 0 20px hsl(var(--primary) / 0.4)',
+						transform: 'scale(1)'
+					},
+					'50%': { 
+						boxShadow: '0 0 40px hsl(var(--primary) / 0.8)',
+						transform: 'scale(1.05)'
+					}
+				},
+				wave: {
+					'0%, 100%': { transform: 'translateX(0px) translateY(0px)' },
+					'25%': { transform: 'translateX(20px) translateY(-10px)' },
+					'50%': { transform: 'translateX(0px) translateY(-20px)' },
+					'75%': { transform: 'translateX(-20px) translateY(-10px)' }
+				},
+				particle: {
+					'0%': { 
+						transform: 'translateX(0) translateY(0) scale(0)',
+						opacity: '0'
+					},
+					'10%': { 
+						opacity: '1',
+						transform: 'scale(1)'
+					},
+					'90%': { 
+						opacity: '1'
+					},
+					'100%': { 
+						transform: 'translateX(200px) translateY(-200px) scale(0)',
+						opacity: '0'
+					}
+				},
+				orbit: {
+					'0%': { transform: 'rotate(0deg) translateX(100px) rotate(0deg)' },
+					'100%': { transform: 'rotate(360deg) translateX(100px) rotate(-360deg)' }
 				}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
-				'accordion-up': 'accordion-up 0.2s ease-out'
+				'accordion-up': 'accordion-up 0.2s ease-out',
+				float: 'float 6s ease-in-out infinite',
+				'rotate-3d': 'rotate-3d 8s linear infinite',
+				morph: 'morph 10s ease-in-out infinite',
+				'pulse-glow': 'pulse-glow 3s ease-in-out infinite',
+				wave: 'wave 4s ease-in-out infinite',
+				particle: 'particle 8s linear infinite',
+				orbit: 'orbit 12s linear infinite'
 			}
 		}
 	},
