@@ -77,7 +77,7 @@ const HeroSection = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.8 }}
-            className="text-6xl md:text-8xl font-bold mb-6 leading-tight"
+            className="text-6xl md:text-8xl font-display font-bold mb-6 leading-tight"
           >
             <span className="gradient-cosmic bg-clip-text text-transparent">
               Experience

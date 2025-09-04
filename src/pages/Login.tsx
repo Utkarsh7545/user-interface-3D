@@ -70,7 +70,7 @@ const Login = ({ onLogin }: LoginProps) => {
             transition={{ delay: 0.3, duration: 0.6 }}
             className="text-center mb-8"
           >
-            <h1 className="text-4xl font-bold mb-2 gradient-cosmic bg-clip-text text-transparent">
+            <h1 className="text-4xl font-bold mb-2 gradient-cosmic bg-clip-text text-transparent font-display">
               Welcome Back
             </h1>
             <p className="text-muted-foreground">Enter your credentials to access your account</p>
